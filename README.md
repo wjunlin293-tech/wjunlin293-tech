@@ -1,6 +1,6 @@
-### 👋 你好，我是 Jeff
+### 👋 Hi,I'm Jeff
 
-做一些自己每天都会用的小东西：**把背单词藏进游戏和打字里**，再顺手做点游戏汉化和效率工具。
+I like do some intereting app in my dailylife
 
 <table>
 <tr>
